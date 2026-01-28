@@ -17,7 +17,7 @@ public class User {
     private String password;
     private String securityQuestion;
     private String answer;
-    private String status;
+    private boolean status;
 
     public int getId() {
         return id;
@@ -83,11 +83,11 @@ public class User {
         this.answer = answer;
     }
 
-    public String getStatus() {
+    public boolean getStatus() {
         return status;
     }
 
-    public void setStatus(String status) {
+    public void setStatus(boolean status) {
         this.status = status;
     }
     
